@@ -1,0 +1,5 @@
+dataset/sliced/voice_001.wav|Madhur|en|welcome to my AI assistant
+dataset/sliced/voice_002.wav|Madhur|en|how can I help you today?
+dataset/sliced/voice_003.wav|Madhur|en|i can answer questions
+dataset/sliced/voice_004.wav|Madhur|en|and help you with different task
+dataset/sliced/voice_005.wav|Madhur|en|what you would like to know

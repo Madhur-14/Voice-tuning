@@ -1,0 +1,28 @@
+
+{
+    "project_name": "indian_ai_voice",
+    "speaker_name": "indian_assistant",
+
+    "language": "en",
+
+    "paths": {
+        "raw_audio": "dataset/raw",
+        "sliced_audio": "dataset/sliced",
+        "metadata": "dataset/metadata",
+        "trained": "trained"
+    },
+
+    "audio": {
+        "sample_rate": 32000,
+        "channels": 1,
+        "min_seconds": 2.0,
+        "max_seconds": 12.0
+    },
+
+    "training": {
+        "gpt_epochs": 15,
+        "sovits_epochs": 8,
+        "batch_size": 4,
+        "save_every_epoch": 4
+    }
+}
